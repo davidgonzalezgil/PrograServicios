@@ -5,7 +5,6 @@ import java.net.*;
 import java.util.Scanner;
 
 public class clienteOBJ {
-
         public static void main(String[] args) {
                 Scanner sc = new Scanner(System.in);
                 String host = "localhost";
@@ -14,8 +13,8 @@ public class clienteOBJ {
                 System.out.println("PROGRAMA CLIENTE INICIADO....");
 
                 try (Socket cliente = new Socket(host, puerto);
-                                ObjectOutputStream perSal = new ObjectOutputStream(cliente.getOutputStream());
-                                ObjectInputStream perEnt = new ObjectInputStream(cliente.getInputStream())) {
+                        ObjectOutputStream perSal = new ObjectOutputStream(cliente.getOutputStream());
+                        ObjectInputStream perEnt = new ObjectInputStream(cliente.getInputStream())) {
 
                         System.out.println("dame el nombre ");
                         String nombre = sc.nextLine();
